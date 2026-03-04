@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal overflow on mobile */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Custom gradient backgrounds — blue theme */
+.gradient-bg {
+  background: linear-gradient(135deg, #2563eb 0%, #0284c7 100%);
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+}
+
+/* Progress bar — width driven by --progress-width CSS variable */
+.progress-fill {
+  width: var(--progress-width, 0%);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+}
